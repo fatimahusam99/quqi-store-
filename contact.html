@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>مركز الرحمة لتبني الحيوانات - تواصل معنا</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>مركز الرحمة لتبني الحيوانات</h1>
+            <nav>
+                <a href="index.html">الرئيسية</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html" class="active">تواصل معنا</a>
+            </nav>
+        </header>
+
+        <main>
+            <h2 class="section-title">نموذج طلب تبني أو استفسار</h2>
+
+            <form id="adoption-form" action="#" method="POST">
+                <label for="fullname">الاسم الكامل:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="أدخل اسمك الثلاثي" maxlength="50"
+                    required>
+
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+                <label for="phone">رقم الهاتف:</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{4}-[0-9]{3}-[0-9]{4}"
+                    placeholder="0770-123-4567" required>
+
+                <label for="message">اسم الحيوان (كلب / أرنب) وملاحظاتك:</label>
+                <textarea id="message" name="message" rows="4" maxlength="300"
+                    placeholder="اكتب اسم الحيوان الذي ترغب بتبنيه..." required></textarea>
+
+                <button type="submit" class="btn">إرسال الطلب</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>معلومات التواصل المباشر</h3>
+                <p><strong>العنوان:</strong> العراق، بابل، الحلة - شارع 60، قرب متنزه بابل</p>
+                <p><strong>الهاتف:</strong> 0770-123-4567</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>جميع الحقوق محفوظة &copy; 2026 مركز الرحمة لتبني الحيوانات - الحلة، بابل</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
